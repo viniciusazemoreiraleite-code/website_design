@@ -92,6 +92,7 @@ export function HomePage({ reducedMotion }) {
       style={{
         '--accent': current.accent,
         '--accent-deep': current.accentDeep,
+        '--accent-shadow': current.accentShadow || current.accentDeep,
         '--accent-ink': current.accentInk
       }}
     >

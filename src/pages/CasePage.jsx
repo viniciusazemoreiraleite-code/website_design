@@ -64,9 +64,11 @@ export function CasePage({ slug, reducedMotion = false }) {
   return (
     <div
       className="case-page"
+      data-case={item.slug}
       style={{
         '--accent': item.accent,
         '--accent-deep': item.accentDeep,
+        '--accent-shadow': item.accentShadow || item.accentDeep,
         '--accent-ink': item.accentInk
       }}
     >

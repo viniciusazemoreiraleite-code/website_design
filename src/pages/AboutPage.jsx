@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ABOUT_DATA } from '../data/about';
@@ -105,14 +104,6 @@ export function AboutPage({ reducedMotion = false }) {
         <div className="about-shell">
           
           <section className="about-hero about-hero--card" aria-label="Apresentação">
-            <Link
-              className="about-back-circle"
-              to="/"
-              aria-label="Voltar para o portfólio"
-            >
-              ←
-            </Link>
-
             <div className="about-portrait-wrap">
               <img
                 src={ABOUT_DATA.portrait}
