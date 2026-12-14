@@ -1,0 +1,46 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sobre",
+      "destination": "/sobre-mim",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "/sobre-mim",
+      "statusCode": 301
+    },
+    {
+      "source": "/cases/bullsbet",
+      "destination": "/bullsbet",
+      "statusCode": 301
+    },
+    {
+      "source": "/cases/jogao",
+      "destination": "/jogao",
+      "statusCode": 301
+    },
+    {
+      "source": "/cases/metropax-moleskine",
+      "destination": "/metropax-moleskine",
+      "statusCode": 301
+    },
+    {
+      "source": "/cases/metropax-wallpaper",
+      "destination": "/metropax-wallpaper",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

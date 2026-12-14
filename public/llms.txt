@@ -1,0 +1,21 @@
+# Vinícius Azeredo Moreira Leite — Portfólio de Design Gráfico
+
+> Designer Gráfico, Diretor de Arte e Analista de Comunicação com mais de 5 anos de experiência em identidade visual, redes sociais, campanhas digitais, UX/UI, CRO e projetos gráficos impressos. Baseado em Belo Horizonte, MG (Brasil).
+
+## Páginas Principais
+- [Portfólio (Início)](https://viniciusdesign.vercel.app/): Vitrine interativa com os 4 cases principais.
+- [Case Bullsbet](https://viniciusdesign.vercel.app/bullsbet): Design gráfico para Instagram, Telegram, banners, pop-ups e manual de marca (crescimento de 154 mil para 210 mil+ seguidores e ~60% de aumento no engajamento).
+- [Case SevenX Jogão](https://viniciusdesign.vercel.app/jogao): Design gráfico para redes sociais, banners e aquisição/retenção (crescimento de 54 mil para 84 mil seguidores e ~32% de aumento no engajamento).
+- [Case Metropax — Moleskine](https://viniciusdesign.vercel.app/metropax-moleskine): Papelaria corporativa premium para mídia kit e fornecedores (capa roxo fosco soft touch com verniz localizado e miolo offset 90g creme).
+- [Case Metropax — Wallpaper](https://viniciusdesign.vercel.app/metropax-wallpaper): Coleção anual de 9 wallpapers institucionais (Janeiro Branco a Novembro Azul).
+- [Sobre mim](https://viniciusdesign.vercel.app/sobre-mim): Trajetória profissional (SevenX Gaming, Hipromed Produtos Médicos, Metropax, Super Compra do Dia), formação em Design Gráfico (Centro Universitário UNA), cursos e ferramentas.
+
+## Competências & Ferramentas
+- Design & IA: Figma, Adobe Photoshop, Adobe Illustrator, Adobe Premiere Pro, Affinity, Canva, IA Generativa.
+- UX/UI & Produto: Design System, CRO, Testes A/B, Arquitetura de Informação, Prototipagem.
+- Web & Dados: HTML5, CSS3, WordPress, Elementor, Microsoft Clarity, Google Analytics.
+
+## Contato
+- E-mail: viniciusazeredomleite@hotmail.com
+- Site: https://viniciusdesign.vercel.app
+- Localização: Belo Horizonte, MG — Brasil
