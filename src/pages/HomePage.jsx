@@ -117,7 +117,7 @@ export function HomePage({ reducedMotion }) {
                   >
                     <picture className="hero-scene__picture">
                       <source
-                        media="(max-width: 768px)"
+                        media="(max-width: 960px)"
                         srcSet={item.heroImageMobile}
                       />
                       <img

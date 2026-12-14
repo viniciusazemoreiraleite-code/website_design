@@ -78,7 +78,7 @@ export function CasePage({ slug, reducedMotion = false }) {
           <div className="case-hero__media">
             <picture className="case-hero__picture">
               <source
-                media="(max-width: 768px)"
+                media="(max-width: 960px)"
                 srcSet={item.heroImageMobile}
               />
               <img
@@ -191,7 +191,7 @@ export function CasePage({ slug, reducedMotion = false }) {
           <div className="about-ground" aria-hidden="true">
             <picture className="about-ground__picture">
               <source
-                media="(max-width: 768px)"
+                media="(max-width: 960px)"
                 srcSet={item.heroImageMobile}
               />
               <img
