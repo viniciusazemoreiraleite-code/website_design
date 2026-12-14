@@ -6,7 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
 const ssrEntry = path.join(rootDir, 'dist-ssr', 'entry-server.js');
-const SITE_URL = 'https://viniciusdesign.vercel.app';
+const SITE_URL = 'https://designgvinicius.vercel.app';
 
 const personSchema = {
   '@type': 'Person',

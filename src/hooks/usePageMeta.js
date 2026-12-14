@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const SITE_URL = 'https://viniciusdesign.vercel.app';
+const SITE_URL = 'https://designgvinicius.vercel.app';
 
 function upsertMeta(attr, key, value) {
   if (!value) return;
