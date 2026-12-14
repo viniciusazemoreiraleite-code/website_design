@@ -76,11 +76,17 @@ export function CasePage({ slug, reducedMotion = false }) {
         
         <section className="case-hero" aria-label={`Capa do case ${item.name}`}>
           <div className="case-hero__media">
-            <img
-              src={item.heroImage}
-              alt={item.heroAlt}
-              className="case-hero__img"
-            />
+            <picture className="case-hero__picture">
+              <source
+                media="(max-width: 768px)"
+                srcSet={item.heroImageMobile}
+              />
+              <img
+                src={item.heroImage}
+                alt={item.heroAlt}
+                className="case-hero__img"
+              />
+            </picture>
             <div className="case-hero__fade" aria-hidden="true" />
           </div>
 
@@ -183,12 +189,18 @@ export function CasePage({ slug, reducedMotion = false }) {
         
         <div ref={footerWrapRef} className="about-ground-wrap case-ground-wrap">
           <div className="about-ground" aria-hidden="true">
-            <img
-              ref={footerBgRef}
-              src={item.heroImage}
-              alt=""
-              className="about-ground__img"
-            />
+            <picture className="about-ground__picture">
+              <source
+                media="(max-width: 768px)"
+                srcSet={item.heroImageMobile}
+              />
+              <img
+                ref={footerBgRef}
+                src={item.heroImage}
+                alt=""
+                className="about-ground__img"
+              />
+            </picture>
             <div className="about-ground__fade-top" />
             <div className="about-ground__veil" />
           </div>

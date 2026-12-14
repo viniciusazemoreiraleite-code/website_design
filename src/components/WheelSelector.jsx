@@ -12,6 +12,18 @@ export function WheelSelector({
   const cardRefs = useRef([]);
 
   useEffect(() => {
+    const isMobile =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 960px)').matches;
+
+    if (isMobile) {
+      cardRefs.current.forEach((el) => {
+        if (!el) return;
+        gsap.set(el, { clearProps: 'transform,opacity,zIndex' });
+      });
+      return;
+    }
+
     const total = cases.length;
 
     cardRefs.current.forEach((el, idx) => {

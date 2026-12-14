@@ -115,12 +115,18 @@ export function HomePage({ reducedMotion }) {
                     className={`hero-scene ${isActive ? 'is-active' : ''}`}
                     aria-hidden={!isActive}
                   >
-                    <img
-                      ref={isActive ? activeImgRef : null}
-                      src={item.heroImage}
-                      alt={item.heroAlt}
-                      className="hero-scene__img"
-                    />
+                    <picture className="hero-scene__picture">
+                      <source
+                        media="(max-width: 768px)"
+                        srcSet={item.heroImageMobile}
+                      />
+                      <img
+                        ref={isActive ? activeImgRef : null}
+                        src={item.heroImage}
+                        alt={item.heroAlt}
+                        className="hero-scene__img"
+                      />
+                    </picture>
                     <div
                       className={`hero-scene__scrim hero-scene__scrim--${item.heroAlign}`}
                     />
