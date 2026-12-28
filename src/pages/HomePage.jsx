@@ -76,8 +76,8 @@ export function HomePage({ reducedMotion }) {
     setIsZooming(true);
     gsap.to(activeImgRef.current, {
       scale: 1.08,
-      duration: 0.55,
-      ease: 'power4.out',
+      duration: 0.38,
+      ease: 'power3.out',
       onComplete: () => {
         navigate(caseItem.route, { state: { fromHub: true } });
       }
@@ -161,38 +161,40 @@ export function HomePage({ reducedMotion }) {
               role="tabpanel"
               aria-label={current.name}
             >
-              <div className="hero-hud-chip">
-                <span className="hud-dot" aria-hidden="true" />
-                <span>
-                  {current.name.toUpperCase()} · {current.indexLabel}/0{CASES.length}
-                </span>
-              </div>
-
-              <h1 className="hero-title">
-                {current.heroTitle.split('\n').map((line, i) => (
-                  <span key={i} className="hero-title__line">
-                    {line}
+              <div key={current.slug} className="hero-content__group">
+                <div className="hero-hud-chip">
+                  <span className="hud-dot" aria-hidden="true" />
+                  <span>
+                    {current.name.toUpperCase()} · {current.indexLabel}/0{CASES.length}
                   </span>
-                ))}
-              </h1>
+                </div>
 
-              <p className="hero-subtitle">{current.heroSubtitle}</p>
+                <h1 className="hero-title">
+                  {current.heroTitle.split('\n').map((line, i) => (
+                    <span key={i} className="hero-title__line">
+                      {line}
+                    </span>
+                  ))}
+                </h1>
 
-              <div className="hero-actions">
-                <button
-                  type="button"
-                  className="cta-primary"
-                  onClick={() => handleEnterCase(current)}
-                >
-                  <span>Acessar</span>
-                  <span aria-hidden="true">→</span>
-                </button>
+                <p className="hero-subtitle">{current.heroSubtitle}</p>
 
-                <span className="hero-scroll-hint">
-                  {current.nextCaseName
-                    ? `↓ Próximo case · ${current.nextCaseName}`
-                    : '↓ Continue rolando para o rodapé'}
-                </span>
+                <div className="hero-actions">
+                  <button
+                    type="button"
+                    className="cta-primary"
+                    onClick={() => handleEnterCase(current)}
+                  >
+                    <span>Acessar case</span>
+                    <span className="cta-primary__arrow" aria-hidden="true">→</span>
+                  </button>
+
+                  <span className="hero-scroll-hint">
+                    {current.nextCaseName
+                      ? `↓ Próximo case · ${current.nextCaseName}`
+                      : '↓ Continue rolando para o rodapé'}
+                  </span>
+                </div>
               </div>
             </div>
           </div>

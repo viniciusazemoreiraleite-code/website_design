@@ -59,8 +59,8 @@ export function WheelSelector({
           opacity: targetOpacity,
           scale: targetScale,
           zIndex: isActive ? 5 : 2,
-          duration: 0.6,
-          ease: 'power4.out',
+          duration: 0.42,
+          ease: 'power3.out',
           overwrite: 'auto'
         });
       }

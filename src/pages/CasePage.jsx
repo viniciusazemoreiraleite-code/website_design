@@ -93,7 +93,7 @@ export function CasePage({ slug, reducedMotion = false }) {
           </div>
 
           <Link className="case-back-btn" to="/">
-            <span aria-hidden="true">←</span>
+            <span className="case-back-btn__arrow" aria-hidden="true">←</span>
             <span>Voltar aos cases</span>
           </Link>
         </section>
@@ -180,8 +180,8 @@ export function CasePage({ slug, reducedMotion = false }) {
                   ← Todos os cases
                 </Link>
                 <Link className="cta-primary" to={nextCase.route}>
-                  <span>Ver case</span>
-                  <span aria-hidden="true">→</span>
+                  <span>Acessar case</span>
+                  <span className="cta-primary__arrow" aria-hidden="true">→</span>
                 </Link>
               </div>
             </section>

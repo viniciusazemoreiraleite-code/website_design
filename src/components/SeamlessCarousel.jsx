@@ -83,12 +83,19 @@ export function SeamlessCarousel({ title, slides, onExpand }) {
       </div>
 
       
-      <div className="seamless-carousel__dots" aria-hidden="true">
+      <div className="seamless-carousel__dots" role="tablist" aria-label={`Navegação de lâminas de ${title}`}>
         {slides.map((s, idx) => (
-          <span
+          <button
             key={s.src}
+            type="button"
+            role="tab"
+            aria-selected={idx === currentSlide}
+            aria-label={`Ir para lâmina ${idx + 1} de ${slides.length}`}
             className={`carousel-dot ${idx === currentSlide ? 'is-active' : ''}`}
-          />
+            onClick={() => scrollToSlide(idx)}
+          >
+            <span className="carousel-dot__pill" aria-hidden="true" />
+          </button>
         ))}
       </div>
     </div>

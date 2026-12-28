@@ -134,7 +134,7 @@ export function AboutPage({ reducedMotion = false }) {
 
           
           <section className="about-columns" aria-label="Experiência e Formação">
-            <div className="about-col">
+            <div id="experiencias" className="about-col">
               <div className="about-col__head">
                 <h2 className="about-section-title">Experiência</h2>
                 {selectedTool && (
@@ -229,11 +229,26 @@ export function AboutPage({ reducedMotion = false }) {
           <section className="about-stacks" aria-label="Stacks e Ferramentas">
             <div className="about-stacks__head">
               <h2 className="about-section-title">Stacks e Ferramentas</h2>
-              <span className="about-stacks__cat" aria-live="polite">
-                {selectedTool
-                  ? `Destacando ${matchingCount} experiência${matchingCount > 1 ? 's' : ''} com ${selectedTool}`
-                  : 'Clique em uma ferramenta para destacar onde foi usada'}
-              </span>
+              <div className="about-stacks__status">
+                <span className="about-stacks__cat" aria-live="polite">
+                  {selectedTool
+                    ? `Destacando ${matchingCount} experiência${matchingCount > 1 ? 's' : ''} com ${selectedTool}`
+                    : 'Clique em uma ferramenta para destacar onde foi usada'}
+                </span>
+                {selectedTool && (
+                  <button
+                    type="button"
+                    className="filter-active-chip"
+                    onClick={() => {
+                      document
+                        .getElementById('experiencias')
+                        ?.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+                    }}
+                  >
+                    Ver experiências ↑
+                  </button>
+                )}
+              </div>
             </div>
 
             <ul className="stacks-grid">
